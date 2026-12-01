@@ -28,7 +28,7 @@
 }
 
 .lens {
-  fill: rgb(251 247 238 / 0.18);
+  fill: var(--sailcloth-18);
 }
 
 .rim,

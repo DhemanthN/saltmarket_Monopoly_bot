@@ -5,7 +5,7 @@
   display: grid;
   place-items: center;
   padding: var(--space-4);
-  background: rgb(31 42 46 / 0.35);
+  background: var(--scrim);
 }
 
 .panel {

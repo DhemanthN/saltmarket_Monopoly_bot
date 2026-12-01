@@ -19,6 +19,22 @@
   --night-panel: #22333C;
   --night-text: #EDE3CF;
 
+  /* Colour: chart and scene (values lifted from component styles, unchanged) */
+  --chart-ink: #BFB59E;
+  --chart-deep: #1D3340;
+  --chart-mark: #F2B27A;
+  --brass-lit-07: rgb(201 162 74 / 0.07);
+  --brass-lit-45: rgb(201 162 74 / 0.45);
+  --brass-lit-50: rgb(201 162 74 / 0.5);
+  --sailcloth-18: rgb(251 247 238 / 0.18);
+  --vignette-edge: rgb(10 20 26 / 0.5);
+  --scrim: rgb(31 42 46 / 0.35);
+  --scene-sky: #EBC9A0;
+  --sea-sky: #8FC6CF;
+  --sea-sand: #F3DDB4;
+  --sea-surf: #2F7F8C;
+  --sun-glow: #FFF4E0;
+
   /* Colour: districts */
   --district-kelp: #4F7A3A;
   --district-reef: #B5523B;

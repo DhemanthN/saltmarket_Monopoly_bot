@@ -1,3 +1,8 @@
+/* Hallmark · checked: 2026-12-01 · genre: editorial (inferred)
+ * floor: 0 FAIL · fixed: 7a, 34, 48, 63, 67 · structural: 0 printed
+ * built: the project · redesign: polish · v2.0.0 */
+/* Hallmark · pre-emit critique: none, polish pass; nothing was planned or recomposed */
+/* Hallmark · dismissed 3 · the stripes on .deed, .active and .sign mark the deed card, active ledger row and signboard of the game HUD · the owner keeps them as game glamour */
 *,
 *::before,
 *::after {
@@ -30,6 +35,7 @@ p {
 
 h1,
 h2 {
+  text-wrap: balance;
   font-family: var(--font-display);
   font-weight: 600;
 }

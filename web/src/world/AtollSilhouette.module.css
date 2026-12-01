@@ -1,9 +1,13 @@
+/* Hallmark · checked: 2026-12-01 · genre: editorial (inferred)
+ * floor: 0 FAIL · fixed: 7a, 34, 48, 63, 67 · structural: 0 printed
+ * built: the project · redesign: polish · v2.0.0 */
+/* Hallmark · pre-emit critique: none, polish pass; nothing was planned or recomposed */
 .world {
   position: absolute;
   inset: 0;
   z-index: var(--z-canvas);
   /* Same as the scene's sky, so the first frames before WebGL draws do not flash paper. */
-  background: #EBC9A0;
+  background: var(--scene-sky);
 }
 
 .label {

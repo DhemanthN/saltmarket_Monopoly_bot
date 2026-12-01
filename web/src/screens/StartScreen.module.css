@@ -7,7 +7,7 @@
 .sea {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, #8fc6cf 0%, #f3ddb4 46%, #2f7f8c 46.2%, #1e5a66 100%);
+  background: linear-gradient(180deg, var(--sea-sky) 0%, var(--sea-sand) 46%, var(--sea-surf) 46.2%, var(--tide) 100%);
 }
 
 .sun {
@@ -17,7 +17,7 @@
   width: clamp(72px, 9vw, 140px);
   aspect-ratio: 1;
   border-radius: 50%;
-  background: #fff4e0;
+  background: var(--sun-glow);
   opacity: 0.8;
 }
 
@@ -28,7 +28,7 @@
   inset-inline-start: 0;
   width: calc(100% - 520px);
   /* Fade the canvas edges into the page sea so the box never shows. */
-  mask-image: linear-gradient(to right, #000 88%, transparent), linear-gradient(to bottom, #000 80%, transparent);
+  mask-image: linear-gradient(to right, var(--night) 88%, transparent), linear-gradient(to bottom, var(--night) 80%, transparent);
   mask-composite: intersect;
 }
 

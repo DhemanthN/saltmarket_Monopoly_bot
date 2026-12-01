@@ -43,3 +43,5 @@ web/dist/
 
 # Pyodide is fetched at build time. web/public/runtime/ is committed as the no-Python build fallback.
 web/public/pyodide/
+
+.hallmark/

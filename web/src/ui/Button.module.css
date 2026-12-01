@@ -1,3 +1,8 @@
+/* Hallmark · checked: 2026-12-01 · genre: editorial (inferred)
+ * floor: 0 FAIL · fixed: 7a, 34, 48, 63, 67 · structural: 0 printed
+ * built: the project · redesign: polish · v2.0.0 */
+/* Hallmark · pre-emit critique: none, polish pass; nothing was planned or recomposed */
+/* Hallmark · dismissed 3 · the stripes on .active ledger rows and .sign signboards mark the current seat and the brass sign of the game HUD · the owner keeps them as game glamour */
 .button {
   min-height: 44px;
   padding: var(--space-2) var(--space-5);

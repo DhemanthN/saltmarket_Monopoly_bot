@@ -77,7 +77,7 @@ export default function ReplayPage() {
           onChange={(e) => setCursor(Number(e.target.value))}
         />
         <span className={styles.readout}>
-          {cursor}/{total} · turn {state.turn} · {last ? last.t : "start"}
+          {cursor}/{total}, turn {state.turn}, {last ? last.t : "start"}
         </span>
         <select aria-label="Quality tier" value={tier ?? "auto"} onChange={(e) => setTier(e.target.value === "auto" ? null : (e.target.value as Tier))}>
           <option value="auto">auto</option>

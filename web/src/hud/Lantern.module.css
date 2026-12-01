@@ -45,7 +45,8 @@
   inset-block-start: calc(100% + var(--space-1));
   inset-inline-start: 0;
   z-index: var(--z-decision);
-  width: min(340px, calc(100vw - var(--space-8)));
+  width: 340px;
+  max-width: calc(100vw - var(--space-8));
   padding: var(--space-4);
   border: 1px solid var(--rule);
   border-radius: var(--radius-panel);
